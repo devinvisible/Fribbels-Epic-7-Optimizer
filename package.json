@@ -5,6 +5,7 @@
     "name": "Fribbels"
   },
   "version": "1.0.0",
+  "license": "MIT",
   "description": "Electron application boilerplate based on React, React Router, Webpack, React Hot Loader for rapid application development",
   "scripts": {
     "build": "concurrently \"yarn build-main\" \"yarn build-renderer\"",
