@@ -122,13 +122,18 @@ if (
 }
 
 const installExtensions = async () => {
-  const installer = require('electron-devtools-installer');
-  const forceDownload = !!process.env.UPGRADE_EXTENSIONS;
-  const extensions = ['REACT_DEVELOPER_TOOLS', 'REDUX_DEVTOOLS'];
+  try {
+    const installer = require('electron-devtools-installer');
+    const forceDownload = !!process.env.UPGRADE_EXTENSIONS;
+    const extensions = ['REACT_DEVELOPER_TOOLS', 'REDUX_DEVTOOLS'];
 
-  return Promise.all(
-    extensions.map((name) => installer.default(installer[name], forceDownload))
-  ).catch(console.log);
+    await Promise.all(
+      extensions.map((name) => installer.default(installer[name], forceDownload))
+    )
+    console.log('Devtools installed successfully');
+  } catch(err) {
+    console.warn('Devtools installation failed:', err.message || err);
+  }
 };
 
 const createWindow = async () => {
