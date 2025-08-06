@@ -324,6 +324,7 @@
   "If the message tells you to, use the Level = 0 filter to manually fix any level 0 items on the Gear tab": "If the message tells you to, use the Level = 0 filter to manually fix any level 0 items on the Gear tab",
   "If you notice for example, you only have 2 rings being used, try expanding your filters to use more ring options. Or if you see too much gear being used, reduce your Top % filter to be more selective.": "If you notice for example, you only have 2 rings being used, try expanding your filters to use more ring options. Or if you see too much gear being used, reduce your Top % filter to be more selective.",
   "Immunity": "Immunity",
+  "Import all heroes": "Import all heroes",
   "Import all 5+ star heroes": "Import all 5+ star heroes",
   "Import all 6 star heroes": "Import all 6 star heroes",
   "Import gear automatically": "Import gear automatically",

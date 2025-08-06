@@ -472,6 +472,7 @@
   "Import heroes and gear automatically": "Импортировать героев и гир автоматически",
   "This importer will scan for your gears and the heroes that they're equipped on. Your build in the optimizer will be replaced with your ingame build. Instructions:": "This importer will scan for your gears and the heroes that they're equipped on. Your build in the optimizer will be replaced with your ingame build. Instructions:",
   "Only import optimizer heroes": "Импортировать только героев оптимизатора",
+  "Import all heroes": "Импортировать всех героев",
   "Import all 6 star heroes": "Импортировать всех 6 звездочных героев",
   "Import all 5+ star heroes": "Импортировать всех 5-6 звездочных героев",
   "Import gear from screenshots": "Импорт гира по скриншотам",

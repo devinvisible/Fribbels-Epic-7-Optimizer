@@ -326,6 +326,7 @@
   "If the message tells you to, use the Level = 0 filter to manually fix any level 0 items on the Gear tab": "Si le message vous le demande, utilisez le filtre Niveau = 0 pour corriger manuellement tous les éléments de niveau 0 dans l'onglet Équipement",
   "If you notice for example, you only have 2 rings being used, try expanding your filters to use more ring options. Or if you see too much gear being used, reduce your Top % filter to be more selective.": "Si vous vous rendez compte par exemple que vous n'avez que 2 anneaux utilisés, vous pouvez essayer d'utiliser des filtres plus permissifs pour voir apparaître d'autres anneaux. Au contraire, si trop de pièces sont utilisées, réduisez le filtre Top % pour filtrer plus de résultats.",
   "Immunity": "Immunité",
+  "Import all heroes": "Importer tous les héros",
   "Import all 5+ star heroes": "Importer les héros 5 étoiles et plus",
   "Import all 6 star heroes": "Importer uniquement les héros 6 étoiles",
   "Import gear automatically": "Importer automatiquement des équipements",

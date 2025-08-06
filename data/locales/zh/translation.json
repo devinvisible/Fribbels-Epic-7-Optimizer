@@ -333,6 +333,7 @@
   "If the message tells you to, use the Level = 0 filter to manually fix any level 0 items on the Gear tab": "前往装备列表, 使用 等级 = 0 过滤器手动解决等级为0的装备导入问题",
   "If you notice for example, you only have 2 rings being used, try expanding your filters to use more ring options. Or if you see too much gear being used, reduce your Top % filter to be more selective.": "例如，如果你注意到你只有两个戒指被使用，尝试扩大筛选范围得以使用较多的戒指选项。或如果你发现使用太多装备，降低Top%以淘汰一些选项",
   "Immunity": "免疫",
+  "Import all heroes": "导入所有英雄",
   "Import all 5+ star heroes": "导入所有五星以上的英雄",
   "Import all 6 star heroes": "导入所有六星英雄",
   "Import gear automatically": "自动导入装备",

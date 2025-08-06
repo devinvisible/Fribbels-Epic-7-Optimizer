@@ -475,6 +475,7 @@
   "Import heroes and gear automatically": "영웅과 장비 자동으로 가져오기",
   "This importer will scan for your gears and the heroes that they're equipped on. Your build in the optimizer will be replaced with your ingame build. Instructions:": "이 가져오기 기능은 장비와 장비를 장착중인 영웅을 스캔합니다. 옵티마이저에서 세팅한 장비들은 인게임 장비들로 대체됩니다. 설명:",
   "Only import optimizer heroes": "Only import optimizer heroes",
+  "Import all heroes": "모든 영웅 가져오기",
   "Import all 6 star heroes": "모든 6성 영웅",
   "Import all 5+ star heroes": "모든 5성 이상 영웅",
   "Import gear from screenshots": "스크린샷에서 장비 가져오기",

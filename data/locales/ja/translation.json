@@ -327,6 +327,7 @@
   "If the message tells you to, use the Level = 0 filter to manually fix any level 0 items on the Gear tab": "'装備'タブを開き、'Level = 0'フィルタを使用して、レベル0の装備を手動で修正する",
   "If you notice for example, you only have 2 rings being used, try expanding your filters to use more ring options. Or if you see too much gear being used, reduce your Top % filter to be more selective.": "例えば、腕輪が2個しか使用されていないことに気づいたら、フィルタを広げて選択肢を増やしてみましょう。また、あまりにも多くの腕輪が使用されている場合は「上位%」のフィルタを減らして、選択肢を狭める事ができます。",
   "Immunity": "免疫",
+  "Import all heroes": "すべてのヒーローをインポートする",
   "Import all 5+ star heroes": "星5以上の英雄すべてをインポート",
   "Import all 6 star heroes": "星6の英雄すべてをインポート",
   "Import gear automatically": "装備の自動読み込み",
