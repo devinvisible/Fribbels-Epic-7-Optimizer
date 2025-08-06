@@ -207,7 +207,7 @@
     "detect-port": "^1.3.0",
     "electron": "^16.0.2",
     "electron-builder": "^22.14.5",
-    "electron-devtools-installer": "^2.2.4",
+    "electron-devtools-installer": "^4.0.0",
     "electron-installer-windows": "^3.0.0",
     "electron-packager": "^15.2.0",
     "electron-rebuild": "latest",
@@ -235,13 +235,13 @@
     "jest": "^26.1.0",
     "lint-staged": "^10.2.11",
     "mini-css-extract-plugin": "^0.9.0",
-    "node-sass": "^4.14.1",
     "opencollective-postinstall": "^2.0.3",
     "optimize-css-assets-webpack-plugin": "^5.0.3",
     "prettier": "^2.0.5",
     "react-test-renderer": "^16.12.0",
     "redux-logger": "^3.0.6",
     "rimraf": "^3.0.0",
+    "sass": "^1.32.0",
     "sass-loader": "^9.0.3",
     "style-loader": "^1.2.1",
     "stylelint": "^13.6.1",
@@ -286,7 +286,8 @@
     "redux-thunk": "^2.3.0",
     "regenerator-runtime": "^0.13.5",
     "source-map-support": "^0.5.19",
-    "watchpack": "^1.7.4"
+    "watchpack": "^1.7.4",
+    "xml2js": "^0.6.2"
   },
   "devEngines": {
     "node": ">=7.x",
