@@ -27,7 +27,11 @@ export default merge(baseConfig, {
   /**
    * Use `module` from `webpack.config.renderer.dev.js`
    */
-  module: require('./webpack.config.renderer.dev.babel').default.module,
+  module: {
+    ...require('./webpack.config.renderer.dev.babel').default.module,
+    exprContextCritical: false,     // suppress 'require(someVar)' warnings
+    unknownContextCritical: false,  // turns off "Critical dependency" warning
+  },
 
   entry: {
     renderer: Object.keys(dependencies || {}),
